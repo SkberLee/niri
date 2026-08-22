@@ -1,0 +1,9 @@
+# Local backups
+*.backup*
+*.bak
+*~
+
+# DMS auto-generated (overwritten by DankMaterialShell)
+# Keep the folder, ignore generated content if you only care about hand-edited config.kdl
+# Comment these out if you want to snapshot DMS layout too.
+# dms/*.kdl
